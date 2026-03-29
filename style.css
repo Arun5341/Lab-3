@@ -1,0 +1,106 @@
+/* ===== Basic Styling ===== */
+body {
+    font-family: Arial;
+}
+
+h1 {
+    color: blue;
+    text-align: center;
+}
+
+/* ===== Selectors ===== */
+.intro {
+    color: green;
+    font-size: 18px;
+}
+
+#highlight {
+    background-color: yellow;
+    padding: 5px;
+}
+
+/* ===== Box Model ===== */
+.box {
+    width: 200px;
+    padding: 20px;
+    border: 3px solid black;
+    margin: 30px;
+    background-color: lightblue;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* ===== Flexbox ===== */
+.flex-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    margin: 40px;
+}
+
+.flex-item {
+    background-color: lightgreen;
+    padding: 20px;
+    width: 120px;
+    text-align: center;
+    border: 2px solid black;
+}
+
+/* ===== Grid Layout ===== */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 40px;
+}
+
+.grid-item {
+    background-color: lightcoral;
+    padding: 20px;
+    text-align: center;
+    border: 2px solid black;
+    font-weight: bold;
+}
+
+/* ===== List Styling ===== */
+.list-style {
+    list-style-type: square;
+    padding-left: 25px;
+}
+
+.list-style li {
+    font-size: 18px;
+    color: darkgreen;
+    margin: 8px 0;
+}
+
+/* ===== Table Styling ===== */
+.styled-table {
+    border-collapse: collapse;
+    width: 60%;
+}
+
+.styled-table th,
+.styled-table td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+.styled-table th {
+    background-color: lightblue;
+}
+
+.styled-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.styled-table tr:hover {
+    background-color: lightyellow;
+}
+
+
+
+
+
